@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind Agent",
+  "description": "Autonomous Document Intelligence & Productivity Agent with multi-step Gemini Function Calling, RAG retrieval, persistent memory, and workflow automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
